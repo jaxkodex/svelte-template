@@ -2235,9 +2235,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"shadcn-svelte@npm:^1.8.1":
-  version: 1.8.1
-  resolution: "shadcn-svelte@npm:1.8.1"
+"shadcn-svelte@npm:^1.8.2":
+  version: 1.8.2
+  resolution: "shadcn-svelte@npm:1.8.2"
   dependencies:
     cn: "npm:^0.3.0"
     commander: "npm:^14.0.0"
@@ -2247,7 +2247,7 @@ __metadata:
     svelte: ^5.0.0
   bin:
     shadcn-svelte: ./dist/index.mjs
-  checksum: 10c0/40709da7f32ce1436c8294b9c1ac8e183c130c362717fa7f7532435a1e743be5563a8c833b8f28b6b8813794204db58504672b60013f4106a906096bf68a1d6d
+  checksum: 10c0/74ea626eaf12cd30309880043ff136daf955ebf16c2303141b52ca333d9d85fd10341eb5a0d7736b5e3b7b6f1da6ffed8e1704431bdaed52d2d083ec3b6f34c0
   languageName: node
   linkType: hard
 
@@ -2352,7 +2352,7 @@ __metadata:
     prettier: "npm:^3.10.1"
     prettier-plugin-svelte: "npm:^4.2.0"
     prettier-plugin-tailwindcss: "npm:^0.8.1"
-    shadcn-svelte: "npm:^1.8.1"
+    shadcn-svelte: "npm:^1.8.2"
     svelte: "npm:^5.59.2"
     svelte-check: "npm:^4.7.8"
     tailwind-merge: "npm:^3.7.1"
