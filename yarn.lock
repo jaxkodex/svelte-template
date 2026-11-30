@@ -2356,7 +2356,7 @@ __metadata:
     svelte: "npm:^5.59.2"
     svelte-check: "npm:^4.7.8"
     tailwind-merge: "npm:^3.7.1"
-    tailwind-variants: "npm:^4.0.2"
+    tailwind-variants: "npm:^4.1.0"
     tailwindcss: "npm:^4.3.5"
     tw-animate-css: "npm:^1.4.0"
     typescript: "npm:^6.0.2"
@@ -2395,10 +2395,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tailwind-variants@npm:^4.0.2":
-  version: 4.0.2
-  resolution: "tailwind-variants@npm:4.0.2"
-  checksum: 10c0/b95f2eeb41f1bc8a44f5b0de7c2db56028d3065a2d756d8d6ec1fc5f235bbad4d291a5d0521e18156492198489cec144c9f7c073ed8d9af6d30b4d0f32032111
+"tailwind-variants@npm:^4.1.0":
+  version: 4.1.0
+  resolution: "tailwind-variants@npm:4.1.0"
+  checksum: 10c0/1802d2244b0f37b81643ed3e5b87c2ba098b5d95dd804a8213d99d190e8b23fa09b8d48cbfa358fd2728ac1b847a230a63c655900e50bd13d2ba8443bd099e6e
   languageName: node
   linkType: hard
 
