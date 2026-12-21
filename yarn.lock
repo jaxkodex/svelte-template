@@ -437,9 +437,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/kit@npm:^3.5.2":
-  version: 3.5.2
-  resolution: "@sveltejs/kit@npm:3.5.2"
+"@sveltejs/kit@npm:^3.5.3":
+  version: 3.5.3
+  resolution: "@sveltejs/kit@npm:3.5.3"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     "@rolldown/pluginutils": "npm:^1.0.1"
@@ -463,7 +463,7 @@ __metadata:
       optional: true
   bin:
     svelte-kit: svelte-kit.js
-  checksum: 10c0/ee021b68d82d169126ee1db92750ea9388da22411f10038c430cebad15e4868dd628ceb9076c408e6c447914149855078e46dccbd6c3bdae592236c6104d8bd8
+  checksum: 10c0/3a3cdef7d678198c29edbb0579fd75323261c6b8c53a89cad9f9a1214c7c066712b9ed83ff7ecdce4707d54800e665eb067111fbf8c5885591f3152b44d82425
   languageName: node
   linkType: hard
 
@@ -2295,7 +2295,7 @@ __metadata:
     "@eslint/js": "npm:^10.0.1"
     "@fontsource-variable/jetbrains-mono": "npm:^5.3.1"
     "@sveltejs/adapter-auto": "npm:^10.0.0"
-    "@sveltejs/kit": "npm:^3.5.2"
+    "@sveltejs/kit": "npm:^3.5.3"
     "@sveltejs/vite-plugin-svelte": "npm:^7.3.3"
     "@tailwindcss/typography": "npm:^0.5.19"
     "@tailwindcss/vite": "npm:^4.3.5"
@@ -2310,7 +2310,7 @@ __metadata:
     prettier-plugin-svelte: "npm:^4.2.0"
     prettier-plugin-tailwindcss: "npm:^0.8.1"
     shadcn-svelte: "npm:^1.8.2"
-    svelte: "npm:^5.60.2"
+    svelte: "npm:^5.61.1"
     svelte-check: "npm:^4.7.9"
     tailwind-merge: "npm:^3.7.3"
     tailwind-variants: "npm:^4.1.0"
@@ -2322,9 +2322,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"svelte@npm:^5.60.2":
-  version: 5.60.2
-  resolution: "svelte@npm:5.60.2"
+"svelte@npm:^5.61.1":
+  version: 5.61.1
+  resolution: "svelte@npm:5.61.1"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -2341,7 +2341,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/61133a9f30ee92f5fe498e19c924d35a5be675bde718be596712c2f1dec6aa5ad8f86b8cf57b0433a1189c9418d616c001afa2c027cfd70308fb4f9b87a11c9d
+  checksum: 10c0/f96550719feb17142e2a870d12cb9963b428bbc2333685f0c66299a06da3a5700bc5a202904a33acd8d32518bf19805747b4223e0dc39ed73064e781aa59c1a1
   languageName: node
   linkType: hard
 
