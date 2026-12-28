@@ -131,10 +131,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/jetbrains-mono@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/jetbrains-mono@npm:5.3.1"
-  checksum: 10c0/e313eeae23b6d27a61305ed928c425e2d359517f73c2d2a8e391accc6d26b9a8ea29bdec69bebe1157ba7eba52e94bb71aac8f7dce620cde3eba059177a85bec
+"@fontsource-variable/jetbrains-mono@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource-variable/jetbrains-mono@npm:6.0.0"
+  checksum: 10c0/c0dd11830d59a8a950c62de209ec242a58d5ee94251b3662ee49d7ef77f20e31a30e77745e9dcebb43f55c996578c7d6d31fcbad2ba95efe858ac9b0ff18ee96
   languageName: node
   linkType: hard
 
@@ -2277,7 +2277,7 @@ __metadata:
   resolution: "svelte-template@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.1"
-    "@fontsource-variable/jetbrains-mono": "npm:^5.3.1"
+    "@fontsource-variable/jetbrains-mono": "npm:^6.0.0"
     "@sveltejs/adapter-auto": "npm:^10.0.0"
     "@sveltejs/kit": "npm:^3.7.0"
     "@sveltejs/vite-plugin-svelte": "npm:^7.4.0"
